@@ -1,0 +1,23 @@
+{
+  "name": "nexus-academia",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Nexus Academia: a mobile-first academic PDF library, starting with FUTMinna.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  }
+}
